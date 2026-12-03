@@ -132,3 +132,13 @@ Complete and submitted: the graded runtime, the demo nodes, and the tests are al
 | `spec/submission_layout.md` | Packaging and grader test rules (free ports, `run_tests.py`, 30 s, rate on slow CPUs) |
 | `agent-notes/PLAN.md` | Original plan, requirements, and design decisions |
 | `agent-notes/HANDOVER.md` | Grader failures and fixes (timeouts, memory test, 5 Hz caching) |
+
+## RX200 arm (`robots/rx200.urdf`)
+
+The Trossen/Interbotix RX200 description, taken unmodified from the instructor's `rx200_driver` kit
+(`urdf/rx200.urdf`; meshes are referenced by `package://` path and are not included). Load it with
+`/param_server/set_param` as `robot_description`; the runtime accepts it (13 links, 12 joints), and a
+`/joint_states` for `waist`, `shoulder`, `elbow`, ... produces `/tf` and `/xform_world`. To move the real
+arm from the runtime, use the driver in the Robot-Interfacing repo. Trossen's `trossen_arm_description`
+repo does not contain an RX200 (it has the WidowX AI); the RX200 xacro is in Interbotix's
+`interbotix_ros_manipulators`.
