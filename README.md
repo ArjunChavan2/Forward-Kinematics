@@ -142,3 +142,15 @@ The Trossen/Interbotix RX200 description, taken unmodified from the instructor's
 arm from the runtime, use the driver in the Robot-Interfacing repo. Trossen's `trossen_arm_description`
 repo does not contain an RX200 (it has the WidowX AI); the RX200 xacro is in Interbotix's
 `interbotix_ros_manipulators`.
+
+### One arm of a dance on the RX200
+
+`python3 tools/retarget_one_arm.py scuba` writes `fsm/rx200_scuba.json`: the left arm of the dual-arm
+choreography renamed to the RX200's joints (shoulder yaw/pitch, elbow pitch, wrist pitch/roll to waist,
+shoulder, elbow, wrist_angle, wrist_rotate), clamped 0.1 rad inside the RX200's limits. Use `--arm right`
+for the other arm. Play it with `make demo`, load `robots/rx200.urdf` as `robot_description`, then
+`/fsm/load_from_file {identifier: "rx200_scuba"}`, `/fsm/update_logic` with that document, and
+`/fsm/set_running {running: true}`. In simulation the runtime reports the expected joint ranges
+(scuba: waist -0.46..0, shoulder -1.2..0, elbow -1.7..0). The two robots' zero poses and joint signs are not
+the same, so the mapping in the script (`MAP`, `SIGN`) is an assumption: run the Robot-Interfacing driver's
+`make dry-run` before `make drive`.

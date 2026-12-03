@@ -1,0 +1,869 @@
+{
+  "initial_state": "Start",
+  "states": [
+    {
+      "name": "Start",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 1",
+          "next_state": "Move 1"
+        }
+      ],
+      "on_arrival": "to_Move 1"
+    },
+    {
+      "name": "Move 7",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -1.7849555921538758,
+          -0.8927,
+          -1.75081067169577,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 8",
+          "next_state": "Move 8"
+        }
+      ],
+      "on_arrival": "to_Move 8"
+    },
+    {
+      "name": "Move 1",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.6264,
+          -1.6622,
+          -0.5876,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 2",
+          "next_state": "Move 2"
+        }
+      ],
+      "on_arrival": "to_Move 2"
+    },
+    {
+      "name": "Move 2",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.473440675484827,
+          -0.2055003069133,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 2 out",
+          "next_state": "Move 2 out"
+        }
+      ],
+      "on_arrival": "to_Move 2 out"
+    },
+    {
+      "name": "Move 2 out",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4734,
+          -0.2055,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 3",
+          "next_state": "Move 3"
+        }
+      ],
+      "on_arrival": "to_Move 3"
+    },
+    {
+      "name": "Move 2 out copy",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4734,
+          -0.2055,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 20",
+          "next_state": "Move 20"
+        }
+      ],
+      "on_arrival": "to_Move 20"
+    },
+    {
+      "name": "Move 3",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.473440675484827,
+          -1.29955407357652,
+          -1.33007070683063,
+          -0.817131552133926,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 2 copy",
+          "next_state": "Move 2 copy"
+        }
+      ],
+      "on_arrival": "to_Move 2 copy"
+    },
+    {
+      "name": "Move 2 copy",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.473440675484827,
+          -0.2055003069133,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 4",
+          "next_state": "Move 4"
+        }
+      ],
+      "on_arrival": "to_Move 4"
+    },
+    {
+      "name": "Move 14",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.473440675484827,
+          -0.2055003069133,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 15",
+          "next_state": "Move 15"
+        }
+      ],
+      "on_arrival": "to_Move 15"
+    },
+    {
+      "name": "Move 4",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -1.41772486617753,
+          -0.883791999242189,
+          0.28687799559092,
+          -0.478418566015638,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 5",
+          "next_state": "Move 5"
+        }
+      ],
+      "on_arrival": "to_Move 5"
+    },
+    {
+      "name": "Move 5",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -1.7849555921538758,
+          0.0349534487272227,
+          1.5231562043547264,
+          -1.24046867727602,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 6",
+          "next_state": "Move 6"
+        }
+      ],
+      "on_arrival": "to_Move 6"
+    },
+    {
+      "name": "Move 6",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.559363394647102,
+          -1.2222885553374,
+          -0.470194225138645,
+          0.921667253280975,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 7",
+          "next_state": "Move 7"
+        }
+      ],
+      "on_arrival": "to_Move 7"
+    },
+    {
+      "name": "Move 8",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -1.7849555921538758,
+          1.82244900933485,
+          -0.863231147049706,
+          0.0,
+          -0.826654473149392
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 9",
+          "next_state": "Move 9"
+        }
+      ],
+      "on_arrival": "to_Move 9"
+    },
+    {
+      "name": "Move 9",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4266,
+          0.9695,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 10",
+          "next_state": "Move 10"
+        }
+      ],
+      "on_arrival": "to_Move 10"
+    },
+    {
+      "name": "Move 10",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          0.19,
+          -0.2365,
+          -0.8594,
+          0.0,
+          0.5
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 11",
+          "next_state": "Move 11"
+        }
+      ],
+      "on_arrival": "to_Move 11"
+    },
+    {
+      "name": "Move 11",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4141,
+          0.5264,
+          -1.7849555921538758,
+          0.0,
+          -0.6
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 12",
+          "next_state": "Move 12"
+        }
+      ],
+      "on_arrival": "to_Move 12"
+    },
+    {
+      "name": "Move 11 copy",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4141,
+          0.5264,
+          -1.7849555921538758,
+          0.0,
+          -0.6
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 13",
+          "next_state": "Move 13"
+        }
+      ],
+      "on_arrival": "to_Move 13"
+    },
+    {
+      "name": "Move 12",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.6264,
+          -1.6622,
+          -0.5876,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 11 copy",
+          "next_state": "Move 11 copy"
+        }
+      ],
+      "on_arrival": "to_Move 11 copy"
+    },
+    {
+      "name": "Move 13",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.1244,
+          1.1196,
+          -0.4597,
+          0.0,
+          -0.3
+        ]
+      },
+      "epsilon": 0.05,
+      "transitions": [
+        {
+          "name": "to_Move 14",
+          "next_state": "Move 14"
+        }
+      ],
+      "on_arrival": "to_Move 14"
+    },
+    {
+      "name": "Move 15",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          0.0,
+          1.3508,
+          -1.22,
+          0.0,
+          -0.3
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 16",
+          "next_state": "Move 16"
+        }
+      ],
+      "on_arrival": "to_Move 16"
+    },
+    {
+      "name": "Move 16",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.5071,
+          -0.9219,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 17",
+          "next_state": "Move 17"
+        }
+      ],
+      "on_arrival": "to_Move 17"
+    },
+    {
+      "name": "Move 16 copy",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.5071,
+          -0.9219,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 24",
+          "next_state": "Move 24"
+        }
+      ],
+      "on_arrival": "to_Move 24"
+    },
+    {
+      "name": "Move 17",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.4636,
+          -1.8172,
+          -0.6516,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 18",
+          "next_state": "Move 18"
+        }
+      ],
+      "on_arrival": "to_Move 18"
+    },
+    {
+      "name": "Move 18",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.245,
+          1.2224,
+          -1.7222,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 19",
+          "next_state": "Move 19"
+        }
+      ],
+      "on_arrival": "to_Move 19"
+    },
+    {
+      "name": "Move 19",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -1.5708,
+          0.0,
+          -1.7849555921538758,
+          0.0,
+          -0.6
+        ]
+      },
+      "epsilon": 0.01,
+      "transitions": [
+        {
+          "name": "to_Move 2 out copy",
+          "next_state": "Move 2 out copy"
+        }
+      ],
+      "on_arrival": "to_Move 2 out copy"
+    },
+    {
+      "name": "Move 20",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.3218,
+          -1.4209,
+          -1.2432,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 21",
+          "next_state": "Move 21"
+        }
+      ],
+      "on_arrival": "to_Move 21"
+    },
+    {
+      "name": "Move 21",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.1038,
+          1.2411,
+          -1.5017,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 22",
+          "next_state": "Move 22"
+        }
+      ],
+      "on_arrival": "to_Move 22"
+    },
+    {
+      "name": "Move 22",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.6264,
+          -1.4279,
+          -0.9435,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 23",
+          "next_state": "Move 23"
+        }
+      ],
+      "on_arrival": "to_Move 23"
+    },
+    {
+      "name": "Move 23",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.1809,
+          0.0,
+          -0.1049,
+          0.0,
+          -0.3
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 16 copy",
+          "next_state": "Move 16 copy"
+        }
+      ],
+      "on_arrival": "to_Move 16 copy"
+    },
+    {
+      "name": "Move 24",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.1419,
+          -1.1778,
+          -1.7849555921538758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 25",
+          "next_state": "Move 25"
+        }
+      ],
+      "on_arrival": "to_Move 25"
+    },
+    {
+      "name": "Move 25",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.1038,
+          1.2411,
+          -1.5017,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_pose_1",
+          "next_state": "Move 26"
+        }
+      ],
+      "on_arrival": "to_pose_1"
+    },
+    {
+      "name": "Move 26",
+      "target": {
+        "joint_names": [
+          "shoulder",
+          "waist",
+          "elbow",
+          "wrist_rotate",
+          "wrist_angle"
+        ],
+        "positions": [
+          -0.5942,
+          -1.3184,
+          -0.9758,
+          0.0,
+          0.0
+        ]
+      },
+      "epsilon": 0.3,
+      "transitions": [
+        {
+          "name": "to_Move 1",
+          "next_state": "Move 1"
+        }
+      ],
+      "on_arrival": "to_Move 1"
+    }
+  ]
+}
