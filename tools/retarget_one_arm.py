@@ -2,6 +2,7 @@
 
     python3 tools/retarget_one_arm.py scuba            # fsm/scuba.json -> fsm/rx200_scuba.json
     python3 tools/retarget_one_arm.py scuba --arm right   # -> fsm/rx200_scuba_right.json
+    python3 tools/retarget_one_arm.py --self-test
 
 The two robots differ at zero: the dual arm HANGS DOWN, the RX200's upper arm points UP. So the dance is
 mirrored through the horizontal plane (z -> -z), which turns "arm hanging" into "arm upright" and every rotation
@@ -87,7 +88,19 @@ def direction_error(doc: dict, out: dict, arm: str) -> float:
     return sum(angles) / len(angles)
 
 
+def self_test() -> None:
+    names = ["left_shoulder_pitch", "left_shoulder_yaw", "left_elbow_pitch", "right_shoulder_pitch"]
+    doc = {"initial_state": "a", "states": [{"name": "a", "target": {"joint_names": names, "positions": [9.0, 1.0, -9.0, 1.0]}}]}
+    out, clamped = retarget(doc, "left")
+    t, limits = out["states"][0]["target"], rx200_limits()
+    assert t["joint_names"] == ["shoulder", "elbow"], t  # yaw has no MAP entry, right_* is the other arm
+    assert all(limits[n][0] <= p <= limits[n][1] for n, p in zip(t["joint_names"], t["positions"])) and clamped == 2
+    print("self-test ok")
+
+
 def main() -> None:
+    if "--self-test" in sys.argv:
+        return self_test()
     argv, arm = sys.argv[1:], "left"
     if "--arm" in argv:  # take the value out so it is not mistaken for the dance name
         k = argv.index("--arm")
