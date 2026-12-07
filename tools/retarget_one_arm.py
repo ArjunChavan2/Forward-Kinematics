@@ -1,7 +1,7 @@
 """Retarget one arm of a dual-arm choreography onto the RX200 (needs src/ for the check; otherwise stdlib).
 
     python3 tools/retarget_one_arm.py scuba            # fsm/scuba.json -> fsm/rx200_scuba.json
-    python3 tools/retarget_one_arm.py scuba --arm right
+    python3 tools/retarget_one_arm.py scuba --arm right   # -> fsm/rx200_scuba_right.json
 
 The two robots differ at zero: the dual arm HANGS DOWN, the RX200's upper arm points UP. So the dance is
 mirrored through the horizontal plane (z -> -z), which turns "arm hanging" into "arm upright" and every rotation
@@ -12,8 +12,8 @@ Joints with no counterpart (shoulder yaw, elbow roll and yaw, wrist yaw) are dro
 MARGIN rad inside the RX200's limits; poses that need the arm above the shoulder or hanging down cannot be reached
 and end up clamped (the count is printed). State names, epsilons and transitions are kept.
 
-The script prints how far the RX200's wrist direction is from the mirrored dual arm's, in the vertical plane;
-the script prints that figure on every run. Still check every dance with
+The script prints, on every run, how far the RX200's wrist direction is from the mirrored dual arm's, in the vertical plane.
+Still check every dance with
 `make dry-run` in the Robot-Interfacing driver before `make arm`; the mirror assumes both URDFs' zero poses as written.
 """
 from __future__ import annotations
@@ -88,8 +88,12 @@ def direction_error(doc: dict, out: dict, arm: str) -> float:
 
 
 def main() -> None:
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    arm = sys.argv[sys.argv.index("--arm") + 1] if "--arm" in sys.argv else "left"
+    argv, arm = sys.argv[1:], "left"
+    if "--arm" in argv:  # take the value out so it is not mistaken for the dance name
+        k = argv.index("--arm")
+        arm = argv[k + 1] if k + 1 < len(argv) else ""
+        del argv[k:k + 2]
+    args = [a for a in argv if not a.startswith("--")]
     if len(args) != 1 or arm not in ("left", "right"):
         sys.exit(__doc__)
     src = os.path.join(ROOT, "fsm", args[0] + ".json")
@@ -98,7 +102,7 @@ def main() -> None:
     with open(src, encoding="utf-8") as f:
         doc = json.load(f)
     out, clamped = retarget(doc, arm)
-    dst = os.path.join(ROOT, "fsm", f"rx200_{args[0]}.json")
+    dst = os.path.join(ROOT, "fsm", f"rx200_{args[0]}{'_right' if arm == 'right' else ''}.json")
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
     print(f"{dst}: {len(out['states'])} states, {clamped} targets clamped to the RX200's limits; "

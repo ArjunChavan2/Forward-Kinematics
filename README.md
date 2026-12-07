@@ -146,7 +146,7 @@ repo does not contain an RX200 (it has the WidowX AI); the RX200 xacro is in Int
 ### One arm of a dance on the RX200
 
 `python3 tools/retarget_one_arm.py scuba` writes `fsm/rx200_scuba.json`: one arm of the dual-arm choreography on the
-RX200 (`--arm right` for the other). The dual arm hangs down at zero and the RX200's upper arm points up, so the dance is
+RX200 (`--arm right` for the other, written to `fsm/rx200_scuba_right.json`). The dual arm hangs down at zero and the RX200's upper arm points up, so the dance is
 mirrored through the horizontal plane: shoulder = -shoulder_pitch, elbow = -elbow_pitch - pi/2, wrist_angle = -wrist_pitch,
 wrist_rotate = -wrist_roll, waist = shoulder_roll; targets are clamped 0.1 rad inside the RX200's limits. The script
 prints how far the RX200's wrist direction is from the mirrored dual arm's (as of this mapping: scuba 21 deg, OrangeJustice
