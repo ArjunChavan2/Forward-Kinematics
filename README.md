@@ -149,8 +149,8 @@ repo does not contain an RX200 (it has the WidowX AI); the RX200 xacro is in Int
 RX200 (`--arm right` for the other). The dual arm hangs down at zero and the RX200's upper arm points up, so the dance is
 mirrored through the horizontal plane: shoulder = -shoulder_pitch, elbow = -elbow_pitch - pi/2, wrist_angle = -wrist_pitch,
 wrist_rotate = -wrist_roll, waist = shoulder_roll; targets are clamped 0.1 rad inside the RX200's limits. The script
-prints how far the RX200's wrist direction is from the mirrored dual arm's (scuba 21 deg, OrangeJustice 32 deg on
-average; an unmirrored copy was about 150 deg off on scuba). Arms-overhead poses cannot be reached and get clamped.
+prints how far the RX200's wrist direction is from the mirrored dual arm's (as of this mapping: scuba 21 deg, OrangeJustice
+32 deg on average, an unmirrored copy about 150 deg off on scuba; the script prints the current value). Arms-overhead poses cannot be reached and get clamped.
 
 Play it with the runtime from `make arm`: load `robots/rx200.urdf` as `robot_description`, then `/fsm/update_logic` with that
 document and `/fsm/set_running {running: true}` (the Robot-Interfacing panel does this). The mirror assumes both URDFs'

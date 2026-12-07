@@ -12,8 +12,8 @@ Joints with no counterpart (shoulder yaw, elbow roll and yaw, wrist yaw) are dro
 MARGIN rad inside the RX200's limits; poses that need the arm above the shoulder or hanging down cannot be reached
 and end up clamped (the count is printed). State names, epsilons and transitions are kept.
 
-The script prints how far the RX200's wrist direction is from the mirrored dual arm's, in the vertical plane
-(scuba: about 21 deg on average with the old, unmirrored mapping at about 150 deg). Still check every dance with
+The script prints how far the RX200's wrist direction is from the mirrored dual arm's, in the vertical plane;
+the script prints that figure on every run. Still check every dance with
 `make dry-run` in the Robot-Interfacing driver before `make arm`; the mirror assumes both URDFs' zero poses as written.
 """
 from __future__ import annotations
