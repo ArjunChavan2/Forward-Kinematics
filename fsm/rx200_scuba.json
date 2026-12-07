@@ -6,15 +6,15 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
           0.0,
           0.0,
-          0.0,
+          -1.5707963267948966,
           0.0,
           0.0
         ]
@@ -33,15 +33,15 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
           0.0,
+          0.1292036732051034,
           0.0,
           0.0
         ]
@@ -66,9 +66,9 @@
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -0.462402744307809,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
           0.0
         ]
@@ -87,16 +87,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -114,16 +114,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -141,16 +141,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -168,16 +168,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -195,16 +195,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -222,16 +222,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -249,16 +249,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -276,16 +276,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -303,16 +303,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -330,16 +330,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -357,16 +357,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -384,16 +384,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
@@ -411,16 +411,16 @@
       "target": {
         "joint_names": [
           "shoulder",
+          "waist",
           "elbow",
           "wrist_rotate",
-          "waist",
           "wrist_angle"
         ],
         "positions": [
-          -1.2,
-          -1.7,
+          1.2,
+          -0.672123436671145,
+          0.1292036732051034,
           0.0,
-          -0.462402744307809,
           0.0
         ]
       },
