@@ -90,9 +90,11 @@ def direction_error(doc: dict, out: dict, arm: str) -> float:
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     arm = sys.argv[sys.argv.index("--arm") + 1] if "--arm" in sys.argv else "left"
-    if len(args) != 1 or arm not in ("left", "right") or arm == args[0]:
+    if len(args) != 1 or arm not in ("left", "right"):
         sys.exit(__doc__)
     src = os.path.join(ROOT, "fsm", args[0] + ".json")
+    if not os.path.isfile(src):
+        sys.exit(f"no choreography {src}")
     with open(src, encoding="utf-8") as f:
         doc = json.load(f)
     out, clamped = retarget(doc, arm)
