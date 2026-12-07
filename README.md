@@ -143,15 +143,11 @@ arm from the runtime, use the driver in the Robot-Interfacing repo. Trossen's `t
 repo does not contain an RX200 (it has the WidowX AI); the RX200 xacro is in Interbotix's
 `interbotix_ros_manipulators`.
 
-### One arm of a dance on the RX200
+### Vertical wave on the RX200
 
-`python3 tools/retarget_one_arm.py scuba` writes `fsm/rx200_scuba.json`: one arm of the dual-arm choreography on the
-RX200 (`--arm right` for the other, written to `fsm/rx200_scuba_right.json`). The dual arm hangs down at zero and the RX200's upper arm points up, so the dance is
-mirrored through the horizontal plane: shoulder = -shoulder_pitch, elbow = -elbow_pitch - pi/2, wrist_angle = -wrist_pitch,
-wrist_rotate = -wrist_roll, waist = shoulder_roll; targets are clamped 0.1 rad inside the RX200's limits. The script
-prints how far the RX200's wrist direction is from the mirrored dual arm's (as of this mapping: scuba 21 deg, OrangeJustice
-32 deg on average, an unmirrored copy about 150 deg off on scuba; the script prints the current value). Arms-overhead poses cannot be reached and get clamped.
-
-Play it with the runtime from `make arm`: load `robots/rx200.urdf` as `robot_description`, then `/fsm/update_logic` with that
-document and `/fsm/set_running {running: true}` (the Robot-Interfacing panel does this). The mirror assumes both URDFs'
-zero poses as written, so run the driver's `make dry-run` before `make arm`.
+`fsm/rx200_vertical_wave_smooth.json` is a ripple that travels up the arm in one vertical plane, centred on straight up
+(shoulder +-30 deg, elbow +-14 deg, wrist angle +-45 deg, 3 waves of 11 s, 4 s in and 4 s out from home). It is a list of
+timed waypoints with velocities, not an FSM table: the Robot-Interfacing panel plays it with a quintic per segment (position and
+velocity matched at every knot) at 20 Hz. `python3 tools/vertical_wave_smooth.py [cycles] [seconds_per_cycle]` regenerates it;
+11 s per wave keeps the wrist near the driver's 0.5 rad/s slew limit. Run `make arm` here, the driver's `make dry-run` first,
+then `make arm`, and play it from the panel (Armed on).
